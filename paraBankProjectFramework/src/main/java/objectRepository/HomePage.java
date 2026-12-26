@@ -20,6 +20,8 @@ public class HomePage {
 	private WebElement fundCreate;
 	@FindBy(xpath = "//a[text()='Withdraw Funds']")
 	private WebElement withdrawLink;
+	@FindBy(xpath = "//a[text()='Withdraw Funds']")
+	private WebElement withdrawLink1;
 
 	public HomePage(WebDriver driver) {
 		PageFactory.initElements(driver, this);
