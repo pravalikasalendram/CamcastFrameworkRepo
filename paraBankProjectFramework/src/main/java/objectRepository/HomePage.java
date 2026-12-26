@@ -12,28 +12,39 @@ public class HomePage {
 	private WebElement register;
 	@FindBy(xpath = "//a[text()='Open New Account']")
 	private WebElement openacc;
-	@FindBy(xpath="//a[text()='Accounts Overview']")
+	@FindBy(xpath = "//a[text()='Accounts Overview']")
 	private WebElement accountoverview;
-	@FindBy(xpath="//a[@href='logout.htm']")
+	@FindBy(xpath = "//a[@href='logout.htm']")
 	private WebElement logout;
-	@FindBy(xpath="//a[text()='Transfer Funds']")
+	@FindBy(xpath = "//a[text()='Transfer Funds']")
 	private WebElement fundCreate;
+	@FindBy(xpath = "//a[text()='Withdraw Funds']")
+	private WebElement withdrawLink;
+
 	public HomePage(WebDriver driver) {
 		PageFactory.initElements(driver, this);
 	}
-public WebElement getLogout()
-{
-	return this.logout;
-}
+
+	public WebElement getLogout() {
+		return this.logout;
+	}
+
+	public WebElement getWithdraw() {
+		return this.withdrawLink;
+	}
+
 	public WebElement getRegister() {
 		return this.register;
 	}
+
 	public WebElement getFund() {
 		return this.fundCreate;
 	}
+
 	public WebElement getOverview() {
 		return this.accountoverview;
 	}
+
 	public WebElement getOpenacc() {
 		return this.openacc;
 	}
@@ -41,20 +52,23 @@ public WebElement getLogout()
 	public void navToRegister() {
 		register.click();
 	}
+
 	WebDriverUtility wu = new WebDriverUtility();
-	public void navToopenacc()
-	{
-		
-		openacc.click(); 
+
+	public void navToopenacc() {
+
+		openacc.click();
 	}
-	public void navToOverview()
-	{
+
+	public void navToOverview() {
 		accountoverview.click();
-	}public void navToLogout()
-	{
+	}
+
+	public void navToLogout() {
 		logout.click();
-	}public void navToFund()
-	{
+	}
+
+	public void navToFund() {
 		fundCreate.click();
 	}
 }
