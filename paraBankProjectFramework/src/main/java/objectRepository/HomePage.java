@@ -29,10 +29,6 @@ public class HomePage {
 		return this.logout;
 	}
 
-	public WebElement getWithdraw() {
-		return this.withdrawLink;
-	}
-
 	public WebElement getRegister() {
 		return this.register;
 	}
